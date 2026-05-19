@@ -1,0 +1,221 @@
+{
+  "main": {
+    "id": "91a6c7ac7909dc37",
+    "type": "split",
+    "children": [
+      {
+        "id": "7304d07c8d2b310e",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "35436c0e6f18a52b",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "01 - Conceitos/08 - Window RO - Adding a sill.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "08 - Window RO - Adding a sill"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "a0b8d33e3ffb4827",
+    "type": "split",
+    "children": [
+      {
+        "id": "6855771fb5807291",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "32c19461634ebc50",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Explorador de arquivos"
+            }
+          },
+          {
+            "id": "f28357e6d8f33eeb",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Procurar"
+            }
+          },
+          {
+            "id": "1dddc1ee94367c6f",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Marcadores"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 200
+  },
+  "right": {
+    "id": "ab4352e0dceb2021",
+    "type": "split",
+    "children": [
+      {
+        "id": "cb116657217ed505",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "b6bd6422adb2bb6c",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Links inversos"
+            }
+          },
+          {
+            "id": "95e3a9dfebaefca2",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Links de saída"
+            }
+          },
+          {
+            "id": "f7507f892b523813",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Etiquetas"
+            }
+          },
+          {
+            "id": "3ee022dfcff560cb",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "Todas as propriedades"
+            }
+          },
+          {
+            "id": "23bcfbf0a3f04f52",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Sumário"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Abrir a troca rápida": false,
+      "graph:Abrir visualização em gráfico": false,
+      "canvas:Criar novo canvas": false,
+      "daily-notes:Abrir a nota de hoje": false,
+      "templates:Inserir modelo": false,
+      "command-palette:Abrir paleta de comandos": false,
+      "bases:Criar nova base": false
+    }
+  },
+  "active": "35436c0e6f18a52b",
+  "lastOpenFiles": [
+    "01 - Conceitos/07 - Cripple studs - on layout.md",
+    "01 - Conceitos/06 - Jack studs or Trimmers.md",
+    "01 - Conceitos/04 - King studs.md",
+    "01 - Conceitos/03 - Rough openings.md",
+    "01 - Conceitos/02 - Double top plate.md",
+    "01 - Conceitos/01 - Stud spacing.md",
+    "02 - Componentes/Header/07 - Flush header.md",
+    "02 - Componentes/Header/06 - Inline header.md",
+    "02 - Componentes/Header/05 - Drop header.md",
+    "02 - Componentes/Header/04 - Spans and beam thickness.md",
+    "02 - Componentes/Header/03 - Single ply header.md",
+    "02 - Componentes/Header/02 - Box beam header.md",
+    "02 - Componentes/Header/01 - Sandwich header.md",
+    "02 - Componentes/Blocking/03 - Edge support blocking.md",
+    "02 - Componentes/Blocking/02 - Fire blocking.md",
+    "02 - Componentes/Blocking/01 - Structural blocking.md",
+    "02 - Componentes/Blocking",
+    "01 - Conceitos/08 - Window RO - Adding a sill.md",
+    "01 - Conceitos/05 - Header.md",
+    "02 - Componentes/Header",
+    "Bem-vindo.md",
+    "Referencias",
+    "02 - Componentes",
+    "01 - Conceitos",
+    "Física/Mecanica dos corpos/Equilíbrio estrutural.md",
+    "Física/Mecanica dos corpos/Cisalhamento.md",
+    "Física/Mecanica dos corpos/Tração.md",
+    "Física/Mecanica dos corpos/Compressão.md",
+    "Física/Mecanica dos corpos/Carga.md",
+    "Física/Mecanica dos corpos/Momento (torque).md",
+    "Física/Mecanica dos corpos/Vetor de força.md",
+    "Física/Mecanica dos corpos",
+    "Física",
+    "Construção",
+    "Construção/Woodframe"
+  ]
+}
